@@ -1,0 +1,70 @@
+.linear-gradient1 {
+  background: #f7f4f3;
+  background: radial-gradient(
+    circle,
+    rgba(247, 244, 243, 1) 0%,
+    rgba(91, 35, 51, 1) 100%
+  );
+}
+.linear-gradient-box {
+  background: #dad8e6;
+  background: linear-gradient(
+    220deg,
+    rgba(218, 216, 230, 0.4) 0%,
+    rgba(237, 218, 218, 1) 100%
+  );
+}
+@font-face {
+  font-family: Lora;
+  src: url("../public/Lora.ttf");
+}
+.bg-log {
+  background-color: #0073cf;
+  background-image: linear-gradient(315deg, #0073cf 0%, #f2f0ef 74%);
+}
+@font-face {
+  font-family: PoppinsB;
+  src: url("../public/Poppins-Bold.ttf");
+}
+font-lora {
+  font-family: Lora;
+}
+.sch {
+
+    background-image: conic-gradient(
+      from 195.47deg at 50% 50%,
+      #ffffff 0%,
+      #c6fff6 12%,
+      #eafffc 24%,
+      #c4e7ff 43%,
+      #d1eeff 60%,
+      #aae4ff 76%,
+      #ffffff 100%
+    );
+
+}
+font-poppinsb {
+  font-family: PoppinsB;
+}
+.linear-gradient-button {
+  background: #dfc5e0;
+  background: linear-gradient(
+    16deg,
+    rgba(223, 197, 224, 0.4) 0%,
+    rgba(237, 149, 216, 1) 100%
+  );
+  border: none;
+  color: black;
+  font-family: Lora;
+}
+.linear-gradient-nv {
+  background: #db77e0;
+  background: radial-gradient(
+    circle,
+    rgba(219, 119, 224, 0.4) 1%,
+    rgba(204, 173, 196, 1) 100%
+  );
+}
+.bg-image-home {
+  background-image: url("../public/3.png");
+}
